@@ -1,0 +1,265 @@
+{
+  "difficulty": 2,
+  "results": [
+    {
+      "world": "Thermodynamics",
+      "level": 1,
+      "title": "Absolute temperature",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 2,
+      "title": "A temperature rise",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 3,
+      "title": "Entropy at a reference state",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 4,
+      "title": "Expansion at fixed internal energy",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 5,
+      "title": "Equal entropy constrains the states",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 6,
+      "title": "A conserved energy-volume product",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 7,
+      "title": "The case c = 1",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 8,
+      "title": "A worked compression",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 1,
+      "title": "Length has a dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 2,
+      "title": "Time has its own dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 3,
+      "title": "Per second",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 4,
+      "title": "The length part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 5,
+      "title": "The time part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 6,
+      "title": "A quantity with units",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 7,
+      "title": "Twenty metres in four seconds",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 8,
+      "title": "Speed times time",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 9,
+      "title": "Where did you finish?",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 10,
+      "title": "Moving in the negative direction",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 11,
+      "title": "Changing the unit",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 12,
+      "title": "Thirty-six kilometres per hour",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 1,
+      "title": "Position is a function",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 2,
+      "title": "The origin cancels",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 3,
+      "title": "The same average on every interval",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 4,
+      "title": "Instantaneous velocity at rest",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 5,
+      "title": "A straight line has constant slope",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 6,
+      "title": "At every instant",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 7,
+      "title": "Zero is a constant velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 8,
+      "title": "Average and instantaneous agree",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 1,
+      "title": "Velocity changes",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 2,
+      "title": "A linear velocity law",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 3,
+      "title": "From values to a function",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 4,
+      "title": "Differentiate velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 5,
+      "title": "Uniform motion has zero acceleration",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 6,
+      "title": "Zero acceleration implies constant velocity",
+      "completed": true,
+      "diagnostics": []
+    }
+  ],
+  "controls": [
+    {
+      "check": "invalid temperature proof rejected",
+      "passed": true
+    },
+    {
+      "check": "current theorem cannot prove itself",
+      "passed": true
+    },
+    {
+      "check": "linarith remains locked before level 8",
+      "passed": true
+    },
+    {
+      "check": "have remains locked before level 7 on the thermal branch",
+      "passed": true
+    },
+    {
+      "check": "all eight thermal levels expose strategy and optional fallback hint flags",
+      "passed": true
+    }
+  ]
+}

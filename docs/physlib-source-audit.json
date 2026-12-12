@@ -1,0 +1,62 @@
+{
+  "physlibCommit": "d0fd66544a9d230412656f15c2f90395c37bba67",
+  "rootModule": "Physlib.Units.WithDim.Speed",
+  "modules": {
+    "Physlib/ClassicalMechanics/Mass/MassUnit.lean": {
+      "expectedGitBlob": "e9c805bf20826caa54123d6bb6bd3fceb6bc64c2",
+      "actualGitBlob": "e9c805bf20826caa54123d6bb6bd3fceb6bc64c2"
+    },
+    "Physlib/Electromagnetism/Charge/ChargeUnit.lean": {
+      "expectedGitBlob": "955a9cb42c7d3e3de4accafc733e7f14a1b9534e",
+      "actualGitBlob": "955a9cb42c7d3e3de4accafc733e7f14a1b9534e"
+    },
+    "Physlib/Meta/TODO/Basic.lean": {
+      "expectedGitBlob": "8b9c93b367b39917660cf2e1431a7cc2c0266b37",
+      "actualGitBlob": "8b9c93b367b39917660cf2e1431a7cc2c0266b37"
+    },
+    "Physlib/SpaceAndTime/Space/LengthUnit.lean": {
+      "expectedGitBlob": "4eb56ef37ecc471ff2263f76351142252719e28c",
+      "actualGitBlob": "4eb56ef37ecc471ff2263f76351142252719e28c"
+    },
+    "Physlib/SpaceAndTime/Time/TimeUnit.lean": {
+      "expectedGitBlob": "5ee4dd0f8163221621ee13e623ab9e2f352369b9",
+      "actualGitBlob": "5ee4dd0f8163221621ee13e623ab9e2f352369b9"
+    },
+    "Physlib/Thermodynamics/Temperature/TemperatureUnits.lean": {
+      "expectedGitBlob": "1f494e182bb040f75c170d61dc907bfcd387018f",
+      "actualGitBlob": "1f494e182bb040f75c170d61dc907bfcd387018f"
+    },
+    "Physlib/Units/Basic.lean": {
+      "expectedGitBlob": "c1b6bc84efe441bab2de05ba1c55a576f992746f",
+      "actualGitBlob": "c1b6bc84efe441bab2de05ba1c55a576f992746f"
+    },
+    "Physlib/Units/Dimension.lean": {
+      "expectedGitBlob": "a3e8a5f32985753106515ab9ee26740a429300c8",
+      "actualGitBlob": "a3e8a5f32985753106515ab9ee26740a429300c8"
+    },
+    "Physlib/Units/Exponent.lean": {
+      "expectedGitBlob": "e4c03010af40dc4ebd54c8902ad47d23e09536bc",
+      "actualGitBlob": "e4c03010af40dc4ebd54c8902ad47d23e09536bc"
+    },
+    "Physlib/Units/LTMCTDimensionBase.lean": {
+      "expectedGitBlob": "e7cc00e3b7e33e05e4e7c8c297588e5eb6fcc44c",
+      "actualGitBlob": "e7cc00e3b7e33e05e4e7c8c297588e5eb6fcc44c"
+    },
+    "Physlib/Units/PositiveRealUnit.lean": {
+      "expectedGitBlob": "8987db90316200d18ab1778e9f6cd82b6e9afc08",
+      "actualGitBlob": "8987db90316200d18ab1778e9f6cd82b6e9afc08"
+    },
+    "Physlib/Units/UnitDependent.lean": {
+      "expectedGitBlob": "95f5804da740aaa193a17767ab1c38f6a0ba511f",
+      "actualGitBlob": "95f5804da740aaa193a17767ab1c38f6a0ba511f"
+    },
+    "Physlib/Units/WithDim/Basic.lean": {
+      "expectedGitBlob": "35e893605e3ca5807eb4a6bfedcae97582652a5b",
+      "actualGitBlob": "35e893605e3ca5807eb4a6bfedcae97582652a5b"
+    },
+    "Physlib/Units/WithDim/Speed.lean": {
+      "expectedGitBlob": "82aed64385a643a988a750da7405d81d2393b5b0",
+      "actualGitBlob": "82aed64385a643a988a750da7405d81d2393b5b0"
+    }
+  }
+}

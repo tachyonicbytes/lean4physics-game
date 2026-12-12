@@ -1,0 +1,42 @@
+{
+  "physlibCommit": "d0fd66544a9d230412656f15c2f90395c37bba67",
+  "rootModule": "Physlib.ClassicalMechanics.FreeParticle.Basic",
+  "modules": {
+    "Physlib/ClassicalMechanics/FreeParticle/Basic.lean": {
+      "expectedGitBlob": "d9acf9d1e9d1b78a8853f54aed2be839b5c0b692",
+      "actualGitBlob": "d9acf9d1e9d1b78a8853f54aed2be839b5c0b692"
+    },
+    "Physlib/SpaceAndTime/Time/Derivatives.lean": {
+      "expectedGitBlob": "64625d1893bfa27f7e0717b6b7d52e5260d6ab72",
+      "actualGitBlob": "64625d1893bfa27f7e0717b6b7d52e5260d6ab72"
+    },
+    "Physlib/SpaceAndTime/Time/InnerProductSpace.lean": {
+      "expectedGitBlob": "45717ea6f604f3a8413291c9043622315e7c186d",
+      "actualGitBlob": "45717ea6f604f3a8413291c9043622315e7c186d"
+    },
+    "Physlib/SpaceAndTime/Time/Basic.lean": {
+      "expectedGitBlob": "63014334fb55c8c6bc28e3a80295fd07677083f7",
+      "actualGitBlob": "63014334fb55c8c6bc28e3a80295fd07677083f7"
+    },
+    "Physlib/SpaceAndTime/Space/Module.lean": {
+      "expectedGitBlob": "8217965b6137a8a511d138f1fb43b5c3242c0fd6",
+      "actualGitBlob": "8217965b6137a8a511d138f1fb43b5c3242c0fd6"
+    },
+    "Physlib/SpaceAndTime/Space/Origin.lean": {
+      "expectedGitBlob": "407ee90489d425c2602af07437ee4f19f872d49c",
+      "actualGitBlob": "407ee90489d425c2602af07437ee4f19f872d49c"
+    },
+    "Physlib/SpaceAndTime/Space/Basic.lean": {
+      "expectedGitBlob": "2349171542672f50063fb395e70840bbcca7403e",
+      "actualGitBlob": "2349171542672f50063fb395e70840bbcca7403e"
+    },
+    "Physlib/Meta/TODO/Basic.lean": {
+      "expectedGitBlob": "8b9c93b367b39917660cf2e1431a7cc2c0266b37",
+      "actualGitBlob": "8b9c93b367b39917660cf2e1431a7cc2c0266b37"
+    },
+    "Physlib/Relativity/Tensors/RealTensor/Vector/Basic.lean": {
+      "expectedGitBlob": "7515945ea0003ed72896985294c72554f5bad37b",
+      "actualGitBlob": "7515945ea0003ed72896985294c72554f5bad37b"
+    }
+  }
+}

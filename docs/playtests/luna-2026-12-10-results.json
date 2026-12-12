@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-10",
+  "agent": "Luna",
+  "model": "gpt-6-luna",
+  "strictInventoryDifficulty": 2,
+  "browserTest": false,
+  "baselineSourceUnchanged": true,
+  "sourceSha256": {
+    "Game.lean": "6cddc09a648db7c90bb6ba4fa9aff14a6b7d53d9fe736398b95b59a6cf924412",
+    "Game/Doc/Definitions.lean": "2197437e5b149d8c7f41ddc79b7baf1ce3bc6cf78103468a1cf248c1d3a775f6",
+    "Game/Doc/Tactics.lean": "e0ea813fe2473f54523c7c8919c13376e34d68cb89c30dcc96f366def5850294",
+    "Game/Doc/Theorems.lean": "74a87fcadb0b91d441243e28228600a9386168ca8c0cc215c67c461ddd5b536a",
+    "Game/Levels/SpeedAndMotion/L01_Length.lean": "a4937ec7ec355d40c7f8d3b90aa4b3c3c9550d15df19d225d96c9454a926387d",
+    "Game/Levels/SpeedAndMotion/L02_Time.lean": "e55eee00968904a89c72f96c328928ae3359b44648153d81316ff9b5fd8bfbc1",
+    "Game/Levels/SpeedAndMotion/L03_ReciprocalTime.lean": "61956c09b6c34a5ada46731a267b924b3de0828c756b6ed58af0dfc090f225c0",
+    "Game/Levels/SpeedAndMotion/L04_SpeedLength.lean": "393fe5dbc93c74d8da7fa21b47566a67ec7b240c3f490841b910d0eeeac8b3bf",
+    "Game/Levels/SpeedAndMotion/L05_SpeedTime.lean": "1bbcd6827c9173bf40002ed130de9deb39ff3ee88c32ecb5e57755818a13f45c",
+    "Game/Levels/SpeedAndMotion/L06_Quotient.lean": "e4f49a16661b2a9f8826fe8646bf62cf20e6055f8f134dc9b51b11abe7c414e3",
+    "Game/Levels/SpeedAndMotion/L07_AverageSpeed.lean": "68d876c2d5d7644251cbae2ba007d7858f758620ceccd2641c3892113ad06409",
+    "Game/Levels/SpeedAndMotion/L08_RecoverDistance.lean": "05f6dcb463a737ecd5914f905ae09f713d717246f2a2256cbbcef8e63441a977",
+    "Game/Levels/SpeedAndMotion/L09_Displacement.lean": "ee9bbb865063b07859362aa5e53aac6d71ca624c9fc28aaa6577959ca860d8ef",
+    "Game/Levels/SpeedAndMotion/L10_Backwards.lean": "229b48c01ce3fd31b86cf073fbb76779c0c0af9c4300e97e3324a6edc29be398",
+    "Game/Levels/SpeedAndMotion/L11_KilometresPerHour.lean": "d5f4c4c810f6018056a5c57aa5a14b23b089a0872a101109fa7799d088cf3c14",
+    "Game/Levels/SpeedAndMotion/L12_Conversion.lean": "ce8b2126a5846f9bff57f162dbc9eb6813108bb1043975009dad6d3ec3fc034f",
+    "Game/Levels/SpeedAndMotion.lean": "8c1425809d5cbbbedabb608674adc91f1d91d8efe2fa60cd2b62c480ec7c7f60",
+    "Game/Metadata.lean": "5aec4abaeba43727e44210c1ef8b2b02d1069ca74a2080f85374840f336b9f87",
+    "Game/Support/Physlib.lean": "0ea6cfb919343eb351b45058943ae3ed7fc197c34ed20985d8db691135221e85"
+  },
+  "levels": [
+    {
+      "level": 1,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": []
+    },
+    {
+      "level": 2,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": []
+    },
+    {
+      "level": 3,
+      "checks": 2,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 1,
+      "documentationRead": []
+    },
+    {
+      "level": 4,
+      "checks": 3,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 1,
+      "documentationRead": []
+    },
+    {
+      "level": 5,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": []
+    },
+    {
+      "level": 6,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": []
+    },
+    {
+      "level": 7,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": [
+        "WithDim.val_div_val"
+      ]
+    },
+    {
+      "level": 8,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": [
+        "div_mul_cancel\u2080"
+      ]
+    },
+    {
+      "level": 9,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": [
+        "WithDim.val_sub"
+      ]
+    },
+    {
+      "level": 10,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": []
+    },
+    {
+      "level": 11,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": [
+        "DimSpeed.oneKilometerPerHour_in_SI"
+      ]
+    },
+    {
+      "level": 12,
+      "checks": 1,
+      "completed": true,
+      "finalDiagnostics": [],
+      "rejectedSubmissions": 0,
+      "documentationRead": []
+    }
+  ]
+}

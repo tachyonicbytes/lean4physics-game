@@ -1,0 +1,32 @@
+{
+  "editorIndices": 9299,
+  "gameFreshness": "passed",
+  "gameServerFreshness": "passed",
+  "proofChecks": [
+    {
+      "world": "SpeedAndMotion",
+      "level": 7,
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 5,
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 6,
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 8,
+      "completed": true,
+      "diagnostics": []
+    }
+  ],
+  "indicesRestored": true
+}

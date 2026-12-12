@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-10",
+  "testKind": "author reference-proof smoke checks, including first-world regression",
+  "environment": "isolated offline validation package /tmp/physics-validation",
+  "leanVersion": "4.36.0",
+  "physlibCommit": "d0fd66544a9d230412656f15c2f90395c37bba67",
+  "strictInventoryDifficulty": 2,
+  "worldSizes": {
+    "SpeedAndMotion": 12,
+    "UniformMotion": 8
+  },
+  "worldDependency": [
+    "SpeedAndMotion",
+    "UniformMotion"
+  ],
+  "initialVisibleAndFallbackHintFlagsVerifiedAt": {
+    "world": "UniformMotion",
+    "level": 1
+  },
+  "results": [
+    {
+      "world": "SpeedAndMotion",
+      "level": 1,
+      "title": "Length has a dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 2,
+      "title": "Time has its own dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 3,
+      "title": "Per second",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 4,
+      "title": "The length part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 5,
+      "title": "The time part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 6,
+      "title": "A quantity with units",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 7,
+      "title": "Twenty metres in four seconds",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 8,
+      "title": "Speed times time",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 9,
+      "title": "Where did you finish?",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 10,
+      "title": "Moving in the negative direction",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 11,
+      "title": "Changing the unit",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 12,
+      "title": "Thirty-six kilometres per hour",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 1,
+      "title": "Position is a function",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 2,
+      "title": "The origin cancels",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 3,
+      "title": "The same average on every interval",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 4,
+      "title": "Instantaneous velocity at rest",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 5,
+      "title": "A straight line has constant slope",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 6,
+      "title": "At every instant",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 7,
+      "title": "Zero is a constant velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 8,
+      "title": "Average and instantaneous agree",
+      "completed": true,
+      "diagnostics": []
+    }
+  ],
+  "controls": [
+    {
+      "check": "rfl remains locked in the first world",
+      "rejected": true
+    },
+    {
+      "check": "current exercise theorem cannot prove itself",
+      "rejected": true,
+      "reason": "current theorem is locked"
+    }
+  ],
+  "sourceSha256": {
+    "Game.lean": "35cfb6c464a7565edc0125d288d03d2625012d09cdd448271f41e752c73fd296",
+    "Game/Doc/Definitions.lean": "2197437e5b149d8c7f41ddc79b7baf1ce3bc6cf78103468a1cf248c1d3a775f6",
+    "Game/Doc/Tactics.lean": "ca995719d1d67021e77b6a45a858bcd415232db43e6f6c2ecefc1a96c1ebae7f",
+    "Game/Doc/Theorems.lean": "74a87fcadb0b91d441243e28228600a9386168ca8c0cc215c67c461ddd5b536a",
+    "Game/Doc/UniformMotion.lean": "216feb1d5d321cc5db2b1468017f0a2372f7f9fdac55d2c12d9ed869c7e38fe8",
+    "Game/Levels/SpeedAndMotion/L01_Length.lean": "a4937ec7ec355d40c7f8d3b90aa4b3c3c9550d15df19d225d96c9454a926387d",
+    "Game/Levels/SpeedAndMotion/L02_Time.lean": "e55eee00968904a89c72f96c328928ae3359b44648153d81316ff9b5fd8bfbc1",
+    "Game/Levels/SpeedAndMotion/L03_ReciprocalTime.lean": "61956c09b6c34a5ada46731a267b924b3de0828c756b6ed58af0dfc090f225c0",
+    "Game/Levels/SpeedAndMotion/L04_SpeedLength.lean": "393fe5dbc93c74d8da7fa21b47566a67ec7b240c3f490841b910d0eeeac8b3bf",
+    "Game/Levels/SpeedAndMotion/L05_SpeedTime.lean": "1bbcd6827c9173bf40002ed130de9deb39ff3ee88c32ecb5e57755818a13f45c",
+    "Game/Levels/SpeedAndMotion/L06_Quotient.lean": "e4f49a16661b2a9f8826fe8646bf62cf20e6055f8f134dc9b51b11abe7c414e3",
+    "Game/Levels/SpeedAndMotion/L07_AverageSpeed.lean": "68d876c2d5d7644251cbae2ba007d7858f758620ceccd2641c3892113ad06409",
+    "Game/Levels/SpeedAndMotion/L08_RecoverDistance.lean": "05f6dcb463a737ecd5914f905ae09f713d717246f2a2256cbbcef8e63441a977",
+    "Game/Levels/SpeedAndMotion/L09_Displacement.lean": "ee9bbb865063b07859362aa5e53aac6d71ca624c9fc28aaa6577959ca860d8ef",
+    "Game/Levels/SpeedAndMotion/L10_Backwards.lean": "229b48c01ce3fd31b86cf073fbb76779c0c0af9c4300e97e3324a6edc29be398",
+    "Game/Levels/SpeedAndMotion/L11_KilometresPerHour.lean": "d5f4c4c810f6018056a5c57aa5a14b23b089a0872a101109fa7799d088cf3c14",
+    "Game/Levels/SpeedAndMotion/L12_Conversion.lean": "ce8b2126a5846f9bff57f162dbc9eb6813108bb1043975009dad6d3ec3fc034f",
+    "Game/Levels/SpeedAndMotion.lean": "8c1425809d5cbbbedabb608674adc91f1d91d8efe2fa60cd2b62c480ec7c7f60",
+    "Game/Levels/UniformMotion/L01_Position.lean": "55f31ad08e092e7c709c07e99b492af89672d5ee94a65a6f3a88fe4e65390ae0",
+    "Game/Levels/UniformMotion/L02_Displacement.lean": "19fb9cfcb6a59821998d17a53688ad853bec7ff58c174462e65c90bd0c1e9b32",
+    "Game/Levels/UniformMotion/L03_AverageVelocity.lean": "5bbe7d941fec83ca6fa0afc55c05fd83b0e6cdb766c107d83c1bc869284806cf",
+    "Game/Levels/UniformMotion/L04_AtRest.lean": "08b7e4393309e87f25e09739417348e1a09c056f9d3b507482978a0230a6f45d",
+    "Game/Levels/UniformMotion/L05_LinearVelocity.lean": "09dd199701e672a28ef99aca430c2f317e2850ad30b0d5d811e4675ce30ca88d",
+    "Game/Levels/UniformMotion/L06_Uniform.lean": "4085b770639d549807126cfa29e04373fbde9e460ac2508c44216398c224cb5b",
+    "Game/Levels/UniformMotion/L07_RestIsUniform.lean": "2a4902b283ad2ad07e67a429b123d7693a0208384c0b96e41b93c58fb2b74be3",
+    "Game/Levels/UniformMotion/L08_AverageMeetsInstant.lean": "6995e5bf7c82a15f9be702c637eea7ba90f18f1e2231f4e7a6549dc1b4c20acf",
+    "Game/Levels/UniformMotion.lean": "fb4c22dd4de8bd6352b392a3fca1ac7d8fa560f4de167eb8503a19025e8ba3af",
+    "Game/Metadata.lean": "5aec4abaeba43727e44210c1ef8b2b02d1069ca74a2080f85374840f336b9f87",
+    "Game/Support/Physlib.lean": "0ea6cfb919343eb351b45058943ae3ed7fc197c34ed20985d8db691135221e85",
+    "Game/Support/UniformMotion.lean": "3c87a69caf8eea6aa1676ad81c6a4b3306196e73b2e2cd61b75479f54de6ca11"
+  }
+}

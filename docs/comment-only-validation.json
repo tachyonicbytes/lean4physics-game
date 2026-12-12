@@ -1,0 +1,270 @@
+{
+  "scope": "Lean comments and docstrings only; lesson strings, statements, proofs and commands unchanged",
+  "leanFiles": 63,
+  "commentWordsBefore": 3409,
+  "commentWordsAfter": 1859,
+  "nonCommentContentUnchanged": true,
+  "files": {
+    "Game.lean": {
+      "nonCommentSha256": "18021509076ecfcaa552f8b4bb9f23a97d1bdb0ddfa6455d502ef93a5999bc65",
+      "sourceSha256": "c682ed11d81d7f7c0a01d9f838ada3f5a19f76087846715a44054ff9b5d4a302"
+    },
+    "lakefile.lean": {
+      "nonCommentSha256": "b2e4951a28914bfbdc3740655dff3724f82a82dd50cd9ae4adcbb0fc51542c7e",
+      "sourceSha256": "8df5d36d843cd2ffc7f03a6ed041418e385d1cfe816a8ddadd2cc63af548f5d9"
+    },
+    "Game/Doc/Acceleration.lean": {
+      "nonCommentSha256": "e87267cd74e2b3ad582967c984b3ef3f1295082a1288aa623bd21a0bd6bf1d7d",
+      "sourceSha256": "88a76462d671087f2142aad31919a0d04948dfcce8ed0554307f4bae490120bb"
+    },
+    "Game/Doc/Definitions.lean": {
+      "nonCommentSha256": "39c5087701b1a866716a59b46f9a3a63dd7421fe4c0db4036577a52a77908e5f",
+      "sourceSha256": "d267048899e83ea8441fe65f2817a6cb0e106840620ba52b7bf45b349c2f2dba"
+    },
+    "Game/Doc/MomentumEnergy.lean": {
+      "nonCommentSha256": "26ef7431bd209ebd9c54f6d9cb29449626b4390abc071de03c61ad4e2aed9ffd",
+      "sourceSha256": "71a337298f9e3ce03f2799d195f7e7e86b72139135b019922e1f59b60e7e28af"
+    },
+    "Game/Doc/Tactics.lean": {
+      "nonCommentSha256": "2c4720c8a352238ef074b36aaf91dd1f3f255915e8fdf736710f01c545abc0e9",
+      "sourceSha256": "981969980b68a3136ace0226d311a0c122b80796fccd75bc76ed067c732d9b2e"
+    },
+    "Game/Doc/Theorems.lean": {
+      "nonCommentSha256": "ce96700326d00046842e978912eda759b1f9741ab254ac0a816503405b176663",
+      "sourceSha256": "24e81b41957e761bd6cd3162480aaa5a1e81ca6055b20ebd1602ab915c791dd4"
+    },
+    "Game/Doc/Thermodynamics.lean": {
+      "nonCommentSha256": "7af636be5d59055844c9bac1c0b901fbbcc4f06a82d68b7405827a59699b6f93",
+      "sourceSha256": "89a57bc2bc6bdc62e8b5008ed7dfc73b988551da295f833c0bc59b3dd02cc8a4"
+    },
+    "Game/Doc/UniformMotion.lean": {
+      "nonCommentSha256": "e151034168c611adf2908123bf09734df2744c202b4c3fc4e551c3ad2ea9e135",
+      "sourceSha256": "82672b4fcf3281192e24f26b35d06b5a5acdf18b69472a16a3722cf317ebfc77"
+    },
+    "Game/Levels/Acceleration/L01_ChangingVelocity.lean": {
+      "nonCommentSha256": "1b04eacc12c6538b10f31f42b84da9bd64aec47daf2e5dcd279abe1d61285220",
+      "sourceSha256": "c0779d70b2cbf40365283415a54f617b61c5aafb4cb97898773ef8d54db6c31b"
+    },
+    "Game/Levels/Acceleration/L02_AverageAcceleration.lean": {
+      "nonCommentSha256": "bed7d14418464468027426a954e4017a72f90efd57b79a65d56dcf3cee24e6cd",
+      "sourceSha256": "430ac072784c8be10d2c0364b79c79f3231b0dd4e71d39a6823e557ead68e62d"
+    },
+    "Game/Levels/Acceleration/L03_VelocityFunction.lean": {
+      "nonCommentSha256": "83b5f66d74e703b732959e7d3248f72d3366dbee6e34538baf41654804d98fc8",
+      "sourceSha256": "d4a5081feafe60892f215100c9054e713768d6a834cb73486900677820df92be"
+    },
+    "Game/Levels/Acceleration/L04_ConstantAcceleration.lean": {
+      "nonCommentSha256": "f0fc60c44d02a02bfd541c4478155c66e20568312ab3bab0a3e13c021dd9e72d",
+      "sourceSha256": "64123daae8ffb4a5915491157f83a7c7dc1d2d1e55ed24a9cd1056ba877e8e5a"
+    },
+    "Game/Levels/Acceleration/L05_UniformHasZero.lean": {
+      "nonCommentSha256": "39fcb912cbd56d0f76e5ce3b95a7a5ab4b55bd5a96e6d68bf79f27aa6ac940af",
+      "sourceSha256": "e7a652d779e4d1725e9d4190536fd4b740e0d5168712e266f7adf68e6628ba69"
+    },
+    "Game/Levels/Acceleration/L06_NewtonsLaw.lean": {
+      "nonCommentSha256": "776353b03271b5553c81dd8535094948991f1d8e9a3657f8de053d59a34b2904",
+      "sourceSha256": "4f66bb299e417db293f76d6ff5e9cb39022dbadc92935dcf03078f384d72a2a7"
+    },
+    "Game/Levels/Acceleration/L07_ZeroImpliesUniform.lean": {
+      "nonCommentSha256": "fa0ecf1653ca549104b61f27dcdd1d24ddb66425f849cbf0ab21c504748b939e",
+      "sourceSha256": "58fe78182308ad8434177f4c6ec0128c37781d221eb2a18f296af1b009d95aa9"
+    },
+    "Game/Levels/Acceleration/L08_NewtonBoss.lean": {
+      "nonCommentSha256": "4bf7ec24f3d8997f36f9afdb86c7ebfb693a19fcac828b4d2a9c38e9cd942ffc",
+      "sourceSha256": "0140b4e8249dd440f83bcaf3adb8df5ea778f28cefdd3772c71fa354da05ee83"
+    },
+    "Game/Levels/Acceleration.lean": {
+      "nonCommentSha256": "36b87474bae488ddde9d1eec3370ab9741c71676d11d19ecb74a08a1213dd378",
+      "sourceSha256": "5372ff8e9fa4e89ccbc37854f69cda0e73bcc239b6f5278f8c854ce7f9c5a452"
+    },
+    "Game/Levels/MomentumEnergy/L01_Momentum.lean": {
+      "nonCommentSha256": "707293a456b6b9c44cf3d48ed6f36035006f660c11abc3d578590d91d001005f",
+      "sourceSha256": "a78739363c8aaa02c4bf7ef242ce47b13d38af4bf95219f23f995ca9554fcd39"
+    },
+    "Game/Levels/MomentumEnergy/L02_NegativeMomentum.lean": {
+      "nonCommentSha256": "af732d42a5548eea258445786d3630dd5223c0c3a709b96cf532ae2c7b60837e",
+      "sourceSha256": "bd9906c8f6c24013049eb62c6602024e85192e638085f9918dba3edce2b4dc85"
+    },
+    "Game/Levels/MomentumEnergy/L03_KineticEnergy.lean": {
+      "nonCommentSha256": "bd085269bd73fc1fdca14e06d1825d9c59df65d07516079a598658455f53826c",
+      "sourceSha256": "a1551056e45139cf73dbdfd868883d4ace74cac1610520058385201d32e1b38b"
+    },
+    "Game/Levels/MomentumEnergy/L04_ReverseVelocity.lean": {
+      "nonCommentSha256": "afc28d72aeecdbef74d59b77e1f1664687702b378dc0d7ab37ef1be1d649cc87",
+      "sourceSha256": "a4502f1de57f043e7ad3e7cca1228d2127aeacd56304f000bf95e5c4ea16c89c"
+    },
+    "Game/Levels/MomentumEnergy/L05_DoubleMomentum.lean": {
+      "nonCommentSha256": "329dc34ab50902e5678b5c9a57714b1360cd35d07a4ddcba740ee4b52b2b7263",
+      "sourceSha256": "23b1355ea5c19e901da7d45eff895ab8c6c2d0b211244421dbb1afda471c87f2"
+    },
+    "Game/Levels/MomentumEnergy/L06_QuadrupleEnergy.lean": {
+      "nonCommentSha256": "77dd11418e272c51b2c0583a2441b74bad6337d35025bb2e728e3cf6d02810e9",
+      "sourceSha256": "f41f0446465a2f68bfc631efce61cea7b6c6cfddbf7cec1a19ed62fdeea1804d"
+    },
+    "Game/Levels/MomentumEnergy/L07_ConstantMomentum.lean": {
+      "nonCommentSha256": "b7332469ec8b576cc37b597bfd52025b4c6f2c41e2188d3280c6bb4c8cf246e0",
+      "sourceSha256": "f54dc28f8ba9f62fa40239f342f3c758f99acc1efb28b9436b135a6df18ae935"
+    },
+    "Game/Levels/MomentumEnergy/L08_EnergyConservation.lean": {
+      "nonCommentSha256": "ac20d7cc719dd6496998f7e132334c43f9c4b662f654fe92afef716519851d2e",
+      "sourceSha256": "bbb2ed225405065ff63057cfd98959c4b570aa9a6d2d2e7a4024ba5838dbb895"
+    },
+    "Game/Levels/MomentumEnergy.lean": {
+      "nonCommentSha256": "e2602f5a8ec8d2526b8bd1ee25cbd82057e62450a511e331dafc065baee7b83c",
+      "sourceSha256": "9c4b8f96968071f8c995aed7712a4fe9508538cb9658f771357c52bcf9d0299f"
+    },
+    "Game/Levels/SpeedAndMotion/L01_Length.lean": {
+      "nonCommentSha256": "1d66191b08fdf9b7ca2d685d9bb4cc1c73a02b542716161b3b87026bf468dbfa",
+      "sourceSha256": "1d72329ef3015476c2dcce2b114fe86c74cf315409194df23b58ec7b9bf7d187"
+    },
+    "Game/Levels/SpeedAndMotion/L02_Time.lean": {
+      "nonCommentSha256": "de84a7bcd50ed74776659ea21342476368092bcd2e24c289aa719bae38a30b20",
+      "sourceSha256": "666dddc6eec2833bbaf631407d25235d28ad48c8fb24c87a841c53b37377d727"
+    },
+    "Game/Levels/SpeedAndMotion/L03_ReciprocalTime.lean": {
+      "nonCommentSha256": "47029f94bf920df03074f15fa5db6bbaf1aec85ad98baf754a4075704b5d89cb",
+      "sourceSha256": "126817a5c83a486916e2db6f01c5fce8ada51bea60c33eba8d6e47e3708d4d98"
+    },
+    "Game/Levels/SpeedAndMotion/L04_SpeedLength.lean": {
+      "nonCommentSha256": "c8dfe5272af8406967aed60589f758e773fb6be4f663673289ad9d509db7d397",
+      "sourceSha256": "5893440944b0cccc54593158b75d34d3634d1576966e091e8f49eb73b8d463f6"
+    },
+    "Game/Levels/SpeedAndMotion/L05_SpeedTime.lean": {
+      "nonCommentSha256": "839a2ba2f039fb7b116aef9b558b0d1365ef4ecd248401b2058aae54a426b385",
+      "sourceSha256": "caf5acdaad13dabb9cedc8f337e10354c2a4bd8d5c4eb9c5892a971f713ba215"
+    },
+    "Game/Levels/SpeedAndMotion/L06_Quotient.lean": {
+      "nonCommentSha256": "46ade1a96528ec82b8d84ed5e993dd2c1e218b49be42a4f35707b7dc9b304817",
+      "sourceSha256": "98d17b8adc72b52fd1f13f2c29918664314d7339ae55c82b957e55fb285b0409"
+    },
+    "Game/Levels/SpeedAndMotion/L07_AverageSpeed.lean": {
+      "nonCommentSha256": "4a96d28554c0a141c6adaadc7e80bbd069603be0c4a7d474be7c86982c868653",
+      "sourceSha256": "4c3424f2a612f4807ee02ba7b3a478ee9020e3ebc96ade2d3d594ed30b95f1dc"
+    },
+    "Game/Levels/SpeedAndMotion/L08_RecoverDistance.lean": {
+      "nonCommentSha256": "a63ceedaba7b64cfd075b805d63e2169dd59001c0bc10e0820bb9aa06d51b23d",
+      "sourceSha256": "f09421d053fdadbacf9913f4213a75acac5347337ed56fcca2fd0c1607e3f71b"
+    },
+    "Game/Levels/SpeedAndMotion/L09_Displacement.lean": {
+      "nonCommentSha256": "0c6c84b4a840cc5c7a6e527bebeca0fa00e3191aaf33b653b9c1aaf0884e24cd",
+      "sourceSha256": "28ade3869e356096e574b6cfb501b8fa0c3c163cc3932767a999c2b7648644f4"
+    },
+    "Game/Levels/SpeedAndMotion/L10_Backwards.lean": {
+      "nonCommentSha256": "6f0faec492d33dacdee506e0031bdcee90794d66aa0aa4baaee1df4608e3b023",
+      "sourceSha256": "9eda1f64a54de2d0055e0d87ad6e732f9953a6dd247ed2436a404be298f3c2b4"
+    },
+    "Game/Levels/SpeedAndMotion/L11_KilometresPerHour.lean": {
+      "nonCommentSha256": "0f3f966da03309579401da49e3048f7a76ffa34c3cd29cecef3f94ab96d13bea",
+      "sourceSha256": "97d982fe2fcc0f4d55e55853df623ad5e05066f1eb863ac7b131e2cd09f2e91e"
+    },
+    "Game/Levels/SpeedAndMotion/L12_Conversion.lean": {
+      "nonCommentSha256": "ba2b73be2849b5f04f1fafb229d0cb69fdefc9711a6e6dd68d37253ed329993a",
+      "sourceSha256": "f4cd6429fb9c35bda6606b83461f600684c969275fc084270014f133506a1c9b"
+    },
+    "Game/Levels/SpeedAndMotion.lean": {
+      "nonCommentSha256": "76a5a510d6a4f8fc2aa2ca2a7d63de71f63065f5db340070ab716b060e52649c",
+      "sourceSha256": "fc3e7a969d85861b9a95ee44ad168e6f4c3123258c32fe110ccf328e0b396868"
+    },
+    "Game/Levels/Thermodynamics/L01_AbsoluteTemperature.lean": {
+      "nonCommentSha256": "c8d35181fff31b9abdf5ff0f09988fb2ed248dc7844cc882f3cd73fbf682a7a1",
+      "sourceSha256": "cb91409c9ef75e7d3c7fc703376825a2bb2d29a129902066bff11d0c36d8474a"
+    },
+    "Game/Levels/Thermodynamics/L02_TemperatureChange.lean": {
+      "nonCommentSha256": "3da36dcc9c57239fb4e37f2d62e92df048ba22a0af44248f619c2479f1cad64b",
+      "sourceSha256": "81fa6ddd774f297bbcd02b68ab1bdb67e5040a5f49293e320b96939b801cc869"
+    },
+    "Game/Levels/Thermodynamics/L03_ReferenceEntropy.lean": {
+      "nonCommentSha256": "09b125440e158332cb3523566dc92b3b86851c331d0ee2a92ee2f5dc163b400f",
+      "sourceSha256": "d342b07fc35a13b0a6351249e73af0270911d9f73d51d09756e2b966a7d1f5e8"
+    },
+    "Game/Levels/Thermodynamics/L04_ExpansionEntropy.lean": {
+      "nonCommentSha256": "6f1395be7dd76a82befc43df3633830aa00e5bb4b58ddb13ebc07590b8e5309e",
+      "sourceSha256": "a1f7a54df7f39f940f61cb9837e338e9604f5e7de230b97de2f4ddf5f9af44fc"
+    },
+    "Game/Levels/Thermodynamics/L05_IsentropicRelation.lean": {
+      "nonCommentSha256": "4a290dc7b64e9959c2ed234c126208b92908d17faf43b0f4d06c32d47a74d0ac",
+      "sourceSha256": "6a08ad1c0dbce50f7aa47602966c2f8014c38ace1caf6005d9575819b87c0497"
+    },
+    "Game/Levels/Thermodynamics/L06_ConservedProduct.lean": {
+      "nonCommentSha256": "84a5c7b4c4d9ed720088bffcd655e381864446643366711eea679f27b2e731b9",
+      "sourceSha256": "a5211b36639904049b4b4fae1b4af82b79efbd5d5e2d71066f8ab6f5045a45d1"
+    },
+    "Game/Levels/Thermodynamics/L07_SimpleModel.lean": {
+      "nonCommentSha256": "5a7ada3b1279d62dcc71299217486b771631228625db6721256d0f93290ddfc2",
+      "sourceSha256": "55448e3d02277eede764d408b7b4f2eca2f4b7e80d7215d9a0692dac316acfad"
+    },
+    "Game/Levels/Thermodynamics/L08_Compression.lean": {
+      "nonCommentSha256": "ae0cdc3e22d7ed8fae30567b98e92cfa956344c955ee6e43ffe0f3f09dc26103",
+      "sourceSha256": "ec0d2215015d04536f331cecaf6cf9dfddeb0c908e45765b29fd76c9d548f1ea"
+    },
+    "Game/Levels/Thermodynamics.lean": {
+      "nonCommentSha256": "35c9811ba31fbd717bd0540e13246ff521e5b54dbe61258fbfc3edfafa9df45f",
+      "sourceSha256": "956c06165f8fe430b139b7ad81d9cddcdefc30a739b0c21b8fe9f8ee085436f1"
+    },
+    "Game/Levels/UniformMotion/L01_FreeParticle.lean": {
+      "nonCommentSha256": "50343494abf3cd183798b7234da4902965f305ee1e59b3339e866356e39c79cf",
+      "sourceSha256": "4cc7273a5a4ee966de99b1add4a7e9c9921225a459e4d1bd6c0d1b83caab6d56"
+    },
+    "Game/Levels/UniformMotion/L02_Position.lean": {
+      "nonCommentSha256": "046917617c3ec2ba0da8732f8c595128cb19d24a1ab9b94bcc167570f6f95abc",
+      "sourceSha256": "b0663b2b8c39083f2e761909ad5e677f6cc2938f581bc3550651f222a1fae506"
+    },
+    "Game/Levels/UniformMotion/L03_Displacement.lean": {
+      "nonCommentSha256": "0ece0602b9a2c03958f78843752c97c8ac8742e29778788cab6cf6c337e7552b",
+      "sourceSha256": "d5557721aeee00486332639cc3b457a08e259aec25ad78a06cbf50850ad8b5ab"
+    },
+    "Game/Levels/UniformMotion/L04_AverageVelocity.lean": {
+      "nonCommentSha256": "a4db6b46cdddc2cbb5028eef5fa31b03a206072074d1aa77321d702e938e608a",
+      "sourceSha256": "9fcca9f9efb1b8489bd3e4c349e0b0e9d3341635e77735739490bb4a7e3b804d"
+    },
+    "Game/Levels/UniformMotion/L05_AtRest.lean": {
+      "nonCommentSha256": "de74c3f147347ae188513ea8c7aa1892036c733ef487ae0507b84862f6d2efae",
+      "sourceSha256": "5465321dc534ca529061793585c5e73daa44328f298910bf50a2a305fdefebef"
+    },
+    "Game/Levels/UniformMotion/L06_LinearVelocity.lean": {
+      "nonCommentSha256": "81d729cbb08072d517098fc8cfafb7dce4cf13d393e91f762f4c4f891352b2f3",
+      "sourceSha256": "d91d29d3c8c6c541baa932a418b7d2bd0558bf7aaebde35a88545869984052ab"
+    },
+    "Game/Levels/UniformMotion/L07_Uniform.lean": {
+      "nonCommentSha256": "de59e6926a2075f8f6e14d46e817dc4dbb480ae235110491a9ac99df50363bf3",
+      "sourceSha256": "f13aea0a649624951c9e5bdd37379255e8192db3af3bd2490c9cff504013e159"
+    },
+    "Game/Levels/UniformMotion/L08_RestIsUniform.lean": {
+      "nonCommentSha256": "4395bc5c059eedf1afa04c2d6d4d0ae0c75c09ae168f8422c7d3559e90bca490",
+      "sourceSha256": "3f17026aad5120ca8e70d2e2f483302c9229eab66d6662d74a5f5843406a693d"
+    },
+    "Game/Levels/UniformMotion/L09_AverageMeetsInstant.lean": {
+      "nonCommentSha256": "2c7b38e1e20014fac7ac0fabf368fb2c0b967eb205a5feb9cac459cec7bfd1df",
+      "sourceSha256": "02f5c14e6bcb2ed83ca722c06f541bb41c4fb96cbeaadf69031f06f20153f841"
+    },
+    "Game/Levels/UniformMotion.lean": {
+      "nonCommentSha256": "314e9a2fbf9519467cb3b6504d7b81820c6fe2c1dde5e38d26f4faf7f7f790d2",
+      "sourceSha256": "e950b0b91b3a4eab62073ce6d603130b0d44c5db01d5fcc35379c1930b306339"
+    },
+    "Game/Metadata.lean": {
+      "nonCommentSha256": "3bc02101a16c5f775632d8c817263c048e65894f383832f41a1186ebf8cec138",
+      "sourceSha256": "76560f1c2d1a1cce30f6ef707084f9dcc152a2f452e03a135db8f07c9631f04b"
+    },
+    "Game/Support/Physlib.lean": {
+      "nonCommentSha256": "7df57fdb8c073e1234926b130f279f0f5cb212b849a98d783c85276af7d34fdc",
+      "sourceSha256": "11ce34f62f6b5169ec4fda0f412f539352bf1e526f495207ae098955fa4f4e33"
+    },
+    "Game/Support/Thermodynamics.lean": {
+      "nonCommentSha256": "bdac68ae0b3dc954e0ed8610886d485132afe061a7fce9444ad4cdf887b40a56",
+      "sourceSha256": "08a4a7f844d059653362a23d8351ae106f67db324a89ad5c09525730416f7a1c"
+    },
+    "Game/Support/UniformMotion.lean": {
+      "nonCommentSha256": "9006e952d1258910fc598794d6ebd3ff742525c3cdea885ce872438e150e53f2",
+      "sourceSha256": "5e2e8e00ad855540df31cd1aa0dfa4b0d72066c2e5eee8f6faf057da826c0bc0"
+    }
+  },
+  "validation": {
+    "canonicalBuild": "passed",
+    "gameAndGameServerFreshness": "passed",
+    "metadataAndWalkthroughs": "passed",
+    "katexExpressions": 60,
+    "pythonAstUnchangedApartFromDocstrings": true,
+    "scriptSyntax": "passed",
+    "runtimeReplay": "not repeated; non-comment Lean content unchanged"
+  }
+}

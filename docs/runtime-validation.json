@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-10",
+  "environment": "isolated offline validation package /tmp/physics-validation",
+  "leanVersion": "4.36.0",
+  "physlibImportedSourceClosureMatchesPinnedCommit": true,
+  "strictInventoryDifficulty": 2,
+  "incorrectProofRejected": true,
+  "levels": [
+    {
+      "level": 1,
+      "title": "Length has a dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 2,
+      "title": "Time has its own dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 3,
+      "title": "Per second",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 4,
+      "title": "The length part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 5,
+      "title": "The time part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 6,
+      "title": "A quantity with units",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 7,
+      "title": "Twenty metres in four seconds",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 8,
+      "title": "Speed times time",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 9,
+      "title": "Where did you finish?",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 10,
+      "title": "Moving in the negative direction",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 11,
+      "title": "Changing the unit",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "level": 12,
+      "title": "Thirty-six kilometres per hour",
+      "completed": true,
+      "diagnostics": []
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "checkedAt": "2026-12-12T20:37:28.708Z",
+  "difficulty": 2,
+  "sourceSha256": {
+    "Game.lean": "c682ed11d81d7f7c0a01d9f838ada3f5a19f76087846715a44054ff9b5d4a302",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lakefile.lean": "8df5d36d843cd2ffc7f03a6ed041418e385d1cfe816a8ddadd2cc63af548f5d9",
+    "Game/Levels/UniformMotion/L01_FreeParticle.lean": "913b202d57fbf60b704fb20307620fae83b9bb092752b923ba534d4e24792f0b",
+    "Game/Levels/UniformMotion/L02_Position.lean": "81374751fcd29466bff0920f3840d9bccf715bbc2ba20b2dfd6eea0137a6c5b0",
+    "Game/Levels/UniformMotion/L03_Displacement.lean": "27f8c5664de76401b4f0917783568c84a7e22290c7ede3ea7e8045fee927c083",
+    "Game/Levels/UniformMotion/L04_AverageVelocity.lean": "088291efc8114bef6094d37930f77e049f8c2db2f99c4623db5f519de5b75382",
+    "Game/Levels/UniformMotion/L05_AtRest.lean": "0c8dde6e430f25c6578c29b97079e3daf4e4085fc2613399b00c81f3e35cd972",
+    "Game/Levels/UniformMotion/L06_LinearVelocity.lean": "c90425c8d3fd439cd7a5101bc1908309f3467fe92e21efc16118ac3bf9133844",
+    "Game/Levels/UniformMotion/L07_Uniform.lean": "3e3c5211404450185dcf86844cb8893ca20cb9f5f73a6c6f52d5b6bf3587b0b6",
+    "Game/Levels/UniformMotion/L08_RestIsUniform.lean": "6fb9c69f763ec34ca7393495d1db5af243ee2628536e79a932f8a296ea3eee3f",
+    "Game/Levels/UniformMotion/L09_AverageMeetsInstant.lean": "40eddd5c4e11a257cc64497604ba143e819a18b862b857b745b29689bd780f84",
+    "Game/Levels/Thermodynamics/L01_AbsoluteTemperature.lean": "05d4abf9d68f89bf7587446d6125fdb5e98029c3b7396c42f6f6e6ce1fa5e84f",
+    "Game/Levels/Thermodynamics/L02_TemperatureChange.lean": "81fa6ddd774f297bbcd02b68ab1bdb67e5040a5f49293e320b96939b801cc869",
+    "Game/Levels/Thermodynamics/L03_ReferenceEntropy.lean": "d342b07fc35a13b0a6351249e73af0270911d9f73d51d09756e2b966a7d1f5e8",
+    "Game/Levels/Thermodynamics/L04_ExpansionEntropy.lean": "baa069857a1d3bed718265e5cc8debc4fad0af96b57f16248b63c29f894c821d",
+    "Game/Levels/Thermodynamics/L05_IsentropicRelation.lean": "88a6e7e0d037d1a676969aaba3b0c1a6580b39c752a790c5381b6faefd7053b9",
+    "Game/Levels/Thermodynamics/L06_ConservedProduct.lean": "c2c582627a8545857498579f648581712e1a5f15aeddbd6323f622ecc132aa68",
+    "Game/Levels/Thermodynamics/L07_SimpleModel.lean": "1e9b84dfc0aa195b71d96f00b5abf1cce10217316f2effc786d9ef39399f40ad",
+    "Game/Levels/Thermodynamics/L08_Compression.lean": "02120fca143b9e3cdca700ebd35890b262a1c666c0d95100213b0925b042937d",
+    "Game/Levels/MomentumEnergy/L01_Momentum.lean": "161e08885d9b6be9afc57ab30718e6f6edb54d00113d24d5713d429655df9b81",
+    "Game/Levels/MomentumEnergy/L02_NegativeMomentum.lean": "b437d11374d60fffb949cf842570cd25af2a094023ec48f0325733afebce96b1",
+    "Game/Levels/MomentumEnergy/L03_KineticEnergy.lean": "3b782ddc029ce89fef1945bd6598be9e1eeab5fbf645f6318509dae4a11f1e0e",
+    "Game/Levels/MomentumEnergy/L04_ReverseVelocity.lean": "ae984e35d3d7e317a2fd9bd10c0e27f0505aef27daf2bbbff3da087053c800ef",
+    "Game/Levels/MomentumEnergy/L05_DoubleMomentum.lean": "bbc66e2c8c37e4fe723ef99a3f9dec6abfdb508095a11578dc3598e4116dde82",
+    "Game/Levels/MomentumEnergy/L06_QuadrupleEnergy.lean": "590b111626f66901f7841a43a60ddf89c7e430f9c5a2a5fc4c57003aa4ec57b3",
+    "Game/Levels/MomentumEnergy/L07_ConstantMomentum.lean": "96ef6104881166695ce1789f14a62f714b59ec2d74977854dc965d21490c63ed",
+    "Game/Levels/MomentumEnergy/L08_EnergyConservation.lean": "a04105a859af4a180238681feadad84d3e44f2a028ab03518272a93d2b77a496",
+    "Game/Levels/Acceleration/L01_ChangingVelocity.lean": "84335538ff47b608fb7a212b926c028d22b0ef5d24a084828b89cd257dbc1f42",
+    "Game/Levels/Acceleration/L02_AverageAcceleration.lean": "63843257d2049263c741d15a511dd16472c992b685ce41da4a3a9c75c7d5b766",
+    "Game/Levels/Acceleration/L03_VelocityFunction.lean": "db0f8ead1c2c22265ac1d78e60d82547138c19dd282f710260103b09ba4a1148",
+    "Game/Levels/Acceleration/L04_ConstantAcceleration.lean": "29735d413e725304326d9f98f62f21c104f7d1f09b070de07a1f9e9f4b3558a5",
+    "Game/Levels/Acceleration/L05_UniformHasZero.lean": "202b6c33cc7b7f36a70d0c7c062ae7241154aa14aeb18041d0d37f7ed9cd5b20",
+    "Game/Levels/Acceleration/L06_NewtonsLaw.lean": "47e0b376398314a7d63fbaafe569e96c4f8760ef8ba195eab0838300ac9d4b87",
+    "Game/Levels/Acceleration/L07_ZeroImpliesUniform.lean": "45c9404b3dce8230c0a1d259aab8013bcd0cefe88fc3f29622e558845b0d77a2",
+    "Game/Levels/Acceleration/L08_NewtonBoss.lean": "1c6b6bf1ff5561f9e6608d0dd9cb862957c7c213d702752285a1e016a242e281"
+  },
+  "results": [
+    {
+      "world": "UniformMotion",
+      "level": 1,
+      "title": "Meet the free particle",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 2,
+      "title": "Position is a function",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 3,
+      "title": "The origin cancels",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 4,
+      "title": "The same average on every interval",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 5,
+      "title": "Instantaneous velocity at rest",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 6,
+      "title": "A straight line has constant slope",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 7,
+      "title": "At every instant",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 8,
+      "title": "Zero is a constant velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 9,
+      "title": "Boss: every interval tells the same story",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 1,
+      "title": "Absolute temperature",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 2,
+      "title": "A temperature rise",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 3,
+      "title": "Entropy at a reference state",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 4,
+      "title": "Expansion at fixed internal energy",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 5,
+      "title": "Equal entropy constrains the states",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 6,
+      "title": "A conserved energy-volume product",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 7,
+      "title": "The case c = 1",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 8,
+      "title": "Boss: compress an ideal gas",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 1,
+      "title": "Mass times velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 2,
+      "title": "Momentum has a direction",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 3,
+      "title": "Energy of motion",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 4,
+      "title": "Reverse direction, keep the energy",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 5,
+      "title": "Double velocity, double momentum",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 6,
+      "title": "Double velocity, four times the energy",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 7,
+      "title": "Constant velocity, conserved momentum",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "MomentumEnergy",
+      "level": 8,
+      "title": "Boss: energy from the equation of motion",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 1,
+      "title": "Velocity changes",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 2,
+      "title": "A linear velocity law",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 3,
+      "title": "From values to a function",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 4,
+      "title": "Differentiate velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 5,
+      "title": "Uniform motion has zero acceleration",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 6,
+      "title": "The free-particle equation of motion",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 7,
+      "title": "Zero acceleration implies constant velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 8,
+      "title": "Boss: Newton's law gives uniform motion",
+      "completed": true,
+      "diagnostics": []
+    }
+  ],
+  "controls": [
+    {
+      "check": "UniformMotion: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "UniformMotion: optional fallback hint",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics: optional fallback hint",
+      "passed": true
+    },
+    {
+      "check": "MomentumEnergy: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "MomentumEnergy: optional fallback hint",
+      "passed": true
+    },
+    {
+      "check": "Acceleration: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "Acceleration: optional fallback hint",
+      "passed": true
+    },
+    {
+      "check": "incorrect temperature proof rejected",
+      "passed": true
+    },
+    {
+      "check": "current exercise cannot prove itself",
+      "passed": true
+    },
+    {
+      "check": "UniformMotion 1: funext remains locked",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics 2: linarith remains locked",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics 2: have remains locked",
+      "passed": true
+    },
+    {
+      "check": "incorrect momentum proof rejected",
+      "passed": true
+    },
+    {
+      "check": "unintroduced conservation theorem cannot bypass the lessons",
+      "passed": true
+    },
+    {
+      "check": "the dynamics result requires the smoothness argument",
+      "passed": true
+    }
+  ]
+}

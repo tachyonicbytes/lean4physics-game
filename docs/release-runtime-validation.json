@@ -1,0 +1,333 @@
+{
+  "checkedAt": "2026-12-10T18:44:28.131Z",
+  "difficulty": 2,
+  "sourceSha256": {
+    "Game.lean": "9d9f9199cc23e5d9ac9bda484fef43575aed81b0a67bde488957ff6826a33d75",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "lakefile.lean": "e8584e45c44337be8c10952c54d3a750addbddd6b5550d6ca7b31e9ff0aaf1ec",
+    "Game/Levels/UniformMotion/L01_Position.lean": "55f31ad08e092e7c709c07e99b492af89672d5ee94a65a6f3a88fe4e65390ae0",
+    "Game/Levels/UniformMotion/L02_Displacement.lean": "19fb9cfcb6a59821998d17a53688ad853bec7ff58c174462e65c90bd0c1e9b32",
+    "Game/Levels/UniformMotion/L03_AverageVelocity.lean": "5bbe7d941fec83ca6fa0afc55c05fd83b0e6cdb766c107d83c1bc869284806cf",
+    "Game/Levels/UniformMotion/L04_AtRest.lean": "08b7e4393309e87f25e09739417348e1a09c056f9d3b507482978a0230a6f45d",
+    "Game/Levels/UniformMotion/L05_LinearVelocity.lean": "09dd199701e672a28ef99aca430c2f317e2850ad30b0d5d811e4675ce30ca88d",
+    "Game/Levels/UniformMotion/L06_Uniform.lean": "4085b770639d549807126cfa29e04373fbde9e460ac2508c44216398c224cb5b",
+    "Game/Levels/UniformMotion/L07_RestIsUniform.lean": "2a4902b283ad2ad07e67a429b123d7693a0208384c0b96e41b93c58fb2b74be3",
+    "Game/Levels/UniformMotion/L08_AverageMeetsInstant.lean": "6995e5bf7c82a15f9be702c637eea7ba90f18f1e2231f4e7a6549dc1b4c20acf",
+    "Game/Levels/Thermodynamics/L01_AbsoluteTemperature.lean": "e34f572da60fd4ca35bd4203bcd742a78972e0ccafc07f48de99901a85e32dad",
+    "Game/Levels/Thermodynamics/L02_TemperatureChange.lean": "ce5096961a7c37594e7d6515146669f690503e4020d8352f98b55d6fbb9ad423",
+    "Game/Levels/Thermodynamics/L03_ReferenceEntropy.lean": "84dad457f49de1bcf3a4e38f07ba1cbb65be5980d46067fb5b14b426d6a3b572",
+    "Game/Levels/Thermodynamics/L04_ExpansionEntropy.lean": "2b9752c16a8e74ef136234b683627bd292b36481383ff195707519ea9ca4d758",
+    "Game/Levels/Thermodynamics/L05_IsentropicRelation.lean": "b509ad4f2fa1f1ed4a7a6f7b7590d8f4f7d96738859c5df244f68867e5146845",
+    "Game/Levels/Thermodynamics/L06_ConservedProduct.lean": "bb7366e41a2873209915bf46e25da2f88a2ed7c40adf99d4be4cb31786bee0e7",
+    "Game/Levels/Thermodynamics/L07_SimpleModel.lean": "aadc6a4ce1a1fc6447ab31c279b18d609a1d2ff8b7449a11b2062f58310b797e",
+    "Game/Levels/Thermodynamics/L08_Compression.lean": "2bcc66f8f6423814edbcc58874f3097d7471f0624b4aa223ef923a129f035869",
+    "Game/Levels/SpeedAndMotion/L01_Length.lean": "a4937ec7ec355d40c7f8d3b90aa4b3c3c9550d15df19d225d96c9454a926387d",
+    "Game/Levels/SpeedAndMotion/L02_Time.lean": "e55eee00968904a89c72f96c328928ae3359b44648153d81316ff9b5fd8bfbc1",
+    "Game/Levels/SpeedAndMotion/L03_ReciprocalTime.lean": "61956c09b6c34a5ada46731a267b924b3de0828c756b6ed58af0dfc090f225c0",
+    "Game/Levels/SpeedAndMotion/L04_SpeedLength.lean": "393fe5dbc93c74d8da7fa21b47566a67ec7b240c3f490841b910d0eeeac8b3bf",
+    "Game/Levels/SpeedAndMotion/L05_SpeedTime.lean": "1bbcd6827c9173bf40002ed130de9deb39ff3ee88c32ecb5e57755818a13f45c",
+    "Game/Levels/SpeedAndMotion/L06_Quotient.lean": "e4f49a16661b2a9f8826fe8646bf62cf20e6055f8f134dc9b51b11abe7c414e3",
+    "Game/Levels/SpeedAndMotion/L07_AverageSpeed.lean": "68d876c2d5d7644251cbae2ba007d7858f758620ceccd2641c3892113ad06409",
+    "Game/Levels/SpeedAndMotion/L08_RecoverDistance.lean": "05f6dcb463a737ecd5914f905ae09f713d717246f2a2256cbbcef8e63441a977",
+    "Game/Levels/SpeedAndMotion/L09_Displacement.lean": "ee9bbb865063b07859362aa5e53aac6d71ca624c9fc28aaa6577959ca860d8ef",
+    "Game/Levels/SpeedAndMotion/L10_Backwards.lean": "229b48c01ce3fd31b86cf073fbb76779c0c0af9c4300e97e3324a6edc29be398",
+    "Game/Levels/SpeedAndMotion/L11_KilometresPerHour.lean": "d5f4c4c810f6018056a5c57aa5a14b23b089a0872a101109fa7799d088cf3c14",
+    "Game/Levels/SpeedAndMotion/L12_Conversion.lean": "ce8b2126a5846f9bff57f162dbc9eb6813108bb1043975009dad6d3ec3fc034f",
+    "Game/Levels/Acceleration/L01_ChangingVelocity.lean": "2ba736d3f81dbc341ca0923be3af80f897dbf1e6859de999a07f41fcfe65fb02",
+    "Game/Levels/Acceleration/L02_AverageAcceleration.lean": "2f99dce217c943ee7fe672f4e0b5d8214fd233cbb24d26f79c2a806b5d121776",
+    "Game/Levels/Acceleration/L03_VelocityFunction.lean": "09fb0848dfac493f76f42d281a44cfe0a02610ab9838ba14455d9a60a414e9ad",
+    "Game/Levels/Acceleration/L04_ConstantAcceleration.lean": "01e16090b228842af0a4757b390879e52f21afef12c223237a6f96671d784aac",
+    "Game/Levels/Acceleration/L05_UniformHasZero.lean": "7a884a3fd202eb9cf805261300ed14bf4bbc596f721bc555c42e4e9eb99db3db",
+    "Game/Levels/Acceleration/L06_ZeroImpliesUniform.lean": "2a2486ab57509c214d0df0c380b79b81eeb276c794d9dd7053275b0cc3d302bd"
+  },
+  "results": [
+    {
+      "world": "UniformMotion",
+      "level": 1,
+      "title": "Position is a function",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 2,
+      "title": "The origin cancels",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 3,
+      "title": "The same average on every interval",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 4,
+      "title": "Instantaneous velocity at rest",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 5,
+      "title": "A straight line has constant slope",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 6,
+      "title": "At every instant",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 7,
+      "title": "Zero is a constant velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "UniformMotion",
+      "level": 8,
+      "title": "Average and instantaneous agree",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 1,
+      "title": "Absolute temperature",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 2,
+      "title": "A temperature rise",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 3,
+      "title": "Entropy at a reference state",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 4,
+      "title": "Expansion at fixed internal energy",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 5,
+      "title": "Equal entropy constrains the states",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 6,
+      "title": "A conserved energy-volume product",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 7,
+      "title": "The case c = 1",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Thermodynamics",
+      "level": 8,
+      "title": "A worked compression",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 1,
+      "title": "Length has a dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 2,
+      "title": "Time has its own dimension",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 3,
+      "title": "Per second",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 4,
+      "title": "The length part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 5,
+      "title": "The time part of speed",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 6,
+      "title": "A quantity with units",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 7,
+      "title": "Twenty metres in four seconds",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 8,
+      "title": "Speed times time",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 9,
+      "title": "Where did you finish?",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 10,
+      "title": "Moving in the negative direction",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 11,
+      "title": "Changing the unit",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "SpeedAndMotion",
+      "level": 12,
+      "title": "Thirty-six kilometres per hour",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 1,
+      "title": "Velocity changes",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 2,
+      "title": "A linear velocity law",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 3,
+      "title": "From values to a function",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 4,
+      "title": "Differentiate velocity",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 5,
+      "title": "Uniform motion has zero acceleration",
+      "completed": true,
+      "diagnostics": []
+    },
+    {
+      "world": "Acceleration",
+      "level": 6,
+      "title": "Zero acceleration implies constant velocity",
+      "completed": true,
+      "diagnostics": []
+    }
+  ],
+  "controls": [
+    {
+      "check": "UniformMotion: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "UniformMotion: optional fallback hint",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics: optional fallback hint",
+      "passed": true
+    },
+    {
+      "check": "SpeedAndMotion: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "Acceleration: initial goal and visible strategy hint",
+      "passed": true
+    },
+    {
+      "check": "Acceleration: optional fallback hint",
+      "passed": true
+    },
+    {
+      "check": "incorrect temperature proof rejected",
+      "passed": true
+    },
+    {
+      "check": "current exercise cannot prove itself",
+      "passed": true
+    },
+    {
+      "check": "SpeedAndMotion 1: rfl remains locked",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics 2: linarith remains locked",
+      "passed": true
+    },
+    {
+      "check": "Thermodynamics 2: have remains locked",
+      "passed": true
+    }
+  ]
+}

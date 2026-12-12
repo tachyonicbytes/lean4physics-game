@@ -1,0 +1,61 @@
+name: build
+run-name: Check physics game and prepare its import archive
+on:
+  workflow_dispatch:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      LAKE_ARTIFACT_CACHE: 'false'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7, matching GameSkeleton
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve dependencies
+        run: make update
+      - name: Restore Mathlib cache
+        run: make cache
+      - name: Build game and Lean runtime
+        run: make build
+      - name: Check importer requirements, metadata and reading previews
+        run: make check
+      - name: Test release validation
+        run: python3 scripts/test-release.py
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '26'
+      - name: Install matching preview engine
+        run: make setup-preview
+      - name: Replay all lessons with strict inventory checks
+        run: make smoke
+      - name: Empty editor index files for hosting
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+        run: python3 scripts/trim-editor-indices.py
+      - name: Verify the importer can use the build and create archive
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+        run: make package
+      - name: Upload import archive
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7, matching GameSkeleton
+        with:
+          name: build-for-server-import
+          path: dist/game.zip
+          if-no-files-found: error
+      - name: Import instructions
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+        run: |
+          {
+            echo '### Import archive prepared'
+            echo
+            echo 'All 33 reference proofs, importer freshness checks, and archive checks passed.'
+            echo
+            echo "When ready to publish, open https://adam.math.hhu.de/import and enter \`${GITHUB_REPOSITORY}\`."
+            echo
+            echo "After import reports Done, play at https://adam.math.hhu.de/g/${GITHUB_REPOSITORY,,}."
+          } >> "$GITHUB_STEP_SUMMARY"

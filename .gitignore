@@ -1,0 +1,8 @@
+.lake/
+/vendor/
+__pycache__/
+.DS_Store
+*.zip
+.i18n/*
+!.i18n/config.json
+/dist/
