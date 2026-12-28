@@ -12,6 +12,19 @@ checks = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(checks)
 
 
+def add_directory(archive, root, base):
+    paths = []
+    for directory, folders, files in os.walk(base):
+        folders[:] = sorted(f for f in folders if f != '__pycache__')
+        # Git requires directories such as .git/refs even when they are empty.
+        archive.write(directory, Path(directory).relative_to(root).as_posix() + '/')
+        for name in folders + files:
+            checks.require(not (Path(directory) / name).is_symlink(),
+                           f'Package contains a symlink: {Path(directory) / name}')
+        paths.extend(Path(directory) / f for f in sorted(files) if f != '.DS_Store')
+    return paths
+
+
 def package(root, destination):
     checks.require(sys.platform == 'linux', 'Hosting archives must be built on Linux; use the GitHub workflow')
     checks.require((root / 'LICENSE').is_file(), 'Choose and add LICENSE before creating a public release')
@@ -31,17 +44,21 @@ def package(root, destination):
                 checks.require(base.exists(), f'Missing package input: {entry}')
                 paths = []
                 if base.is_dir():
-                    for directory, folders, files in os.walk(base):
-                        folders[:] = sorted(f for f in folders if f != '__pycache__')
-                        for name in folders + files:
-                            checks.require(not (Path(directory) / name).is_symlink(),
-                                           f'Package contains a symlink: {Path(directory) / name}')
-                        paths.extend(Path(directory) / f for f in sorted(files) if f != '.DS_Store')
+                    paths = add_directory(archive, root, base)
                 else:
                     paths = [base]
                 for file in paths:
                     checks.require(not file.is_symlink(), f'Package contains a symlink: {file}')
-                    archive.write(file, file.relative_to(root).as_posix())
+                    name = file.relative_to(root).as_posix()
+                    if name == '.lake/packages/Physlib/lakefile.toml':
+                        # The server mounts the game read-only and has an empty Lake cache.
+                        config = file.read_text()
+                        checks.require(config.count('enableArtifactCache = true') == 1,
+                                       'Unexpected Physlib artifact-cache configuration')
+                        archive.writestr(name, config.replace('enableArtifactCache = true',
+                                                              'enableArtifactCache = false'))
+                    else:
+                        archive.write(file, name)
         checks.validate(temporary)
         temporary.replace(destination)
     finally:

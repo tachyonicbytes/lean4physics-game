@@ -79,8 +79,13 @@ The release steps:
    trimming, then create `dist/game.zip` with `make package`.
 5. Validate its layout, pinned Git manifest, game metadata, level sources,
    compiled objects, runtime, license files and index placeholders. Root Git
-   metadata and the development engine are excluded.
-6. Upload the ZIP as `build-for-server-import` and print manual import
+   metadata and the development engine are excluded. Dependency Git directories,
+   including empty directories, are preserved. The archive disables Physlib’s
+   local artifact cache in its Lake configuration because the server is read-only;
+   the pinned Physlib source files are unchanged.
+6. Extract the archive into a fresh directory and check every dependency revision
+   and both importer freshness commands with a fresh home and read-only files.
+7. Upload the ZIP as `build-for-server-import` and print manual import
    instructions in the workflow summary.
 
 Hosting archives must be built on Linux. The packaging script refuses a macOS

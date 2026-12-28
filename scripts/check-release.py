@@ -50,7 +50,18 @@ def validate(archive):
             needed(name)
         require(release.read('lean-toolchain').decode().strip() == 'leanprover/lean4:v4.36.0',
                 'Wrong Lean toolchain')
-        check_manifest(json.loads(release.read('lake-manifest.json')))
+        manifest = json.loads(release.read('lake-manifest.json'))
+        check_manifest(manifest)
+        for package in manifest['packages']:
+            git = f".lake/packages/{package['name']}/.git"
+            for name in ('HEAD', 'config'):
+                needed(f'{git}/{name}')
+            for directory in ('refs', 'objects'):
+                require(f'{git}/{directory}/' in names, f'Missing Git directory: {git}/{directory}/')
+        physlib_config = '.lake/packages/Physlib/lakefile.toml'
+        needed(physlib_config)
+        require(re.search(rb'^enableArtifactCache\s*=\s*false\s*$', release.read(physlib_config), re.M),
+                'Physlib artifact cache must be disabled for the read-only server')
         metadata = json.loads(release.read('.lake/gamedata/game.json'))
         require(metadata['worldSize'] == WORLDS, 'Unexpected world/level counts')
         for world, count in WORLDS.items():
