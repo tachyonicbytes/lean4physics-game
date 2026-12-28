@@ -25,7 +25,11 @@ for (const name of ['Game.lean', 'lean-toolchain', 'lakefile.lean']) {
   hashes[name] = digest(await fs.readFile(path.join(root, name)));
 }
 
-function proofFromSource(source) {
+function proofFromSource(source, level) {
+  const levels = source.split(/^Level (\d+)\s*$/m);
+  const index = levels.findIndex((part, i) => i % 2 === 1 && Number(part) === level);
+  if (index < 0) throw new Error(`Missing level ${level}`);
+  source = levels[index + 1];
   const start = source.search(/^Statement\b/m);
   if (start < 0) throw new Error('Missing Statement');
   const header = source.indexOf(':= by\n', start);
@@ -68,7 +72,7 @@ try {
       const filename = metadata.module.replaceAll('.', '/') + '.lean';
       const source = await fs.readFile(path.join(root, filename), 'utf8');
       hashes[filename] = digest(source);
-      const result = await check(world, level, proofFromSource(source));
+      const result = await check(world, level, proofFromSource(source, level));
       const item = { world, level, title: metadata.title, completed: result.completed,
         diagnostics: diagnostics(result) };
       results.push(item);

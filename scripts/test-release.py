@@ -33,7 +33,7 @@ def fixture():
     files['.lake/build/lib/lean/Game.ilean'] = b''
     for world, count in checks.WORLDS.items():
         for number in range(1, count + 1):
-            module = f'Game.Levels.{world}.L{number:02}'
+            module = f'Game.Levels.{world}'
             files[f'.lake/gamedata/level__{world}__{number}.json'] = json.dumps({'module': module}).encode()
             files[module.replace('.', '/') + '.lean'] = b'fixture source'
             files['.lake/build/lib/lean/' + module.replace('.', '/') + '.olean'] = b'fixture object'
@@ -71,7 +71,7 @@ class ReleaseChecks(unittest.TestCase):
 
     def test_missing_published_diagram(self):
         files = fixture()
-        files['Game/Levels/UniformMotion/L01.lean'] = b'Introduction "![Track](images/track.svg)"'
+        files['Game/Levels/UniformMotion.lean'] = b'Introduction "![Track](images/track.svg)"'
         files['images/track.svg'] = b'<svg/>'
         with self.assertRaisesRegex(ValueError, 'Missing or empty .lake/gamedata/images/track.svg'):
             self.run_archive(files)
@@ -106,7 +106,7 @@ class ReleaseChecks(unittest.TestCase):
 
     def test_missing_level_source(self):
         files = fixture()
-        del files['Game/Levels/Thermodynamics/L08.lean']
+        del files['Game/Levels/Thermodynamics.lean']
         with self.assertRaisesRegex(ValueError, 'Missing or empty'):
             self.run_archive(files)
 

@@ -26,9 +26,12 @@ def render(root, world, title):
     if world == 'Thermodynamics':
         text += ('This world branches directly from Uniform motion. The temperature type and\n'
                  'ideal-gas entropy coordinates are separate APIs; quantities use consistent units.\n\n')
-    levels = sorted((root / f'Game/Levels/{world}').glob('*.lean'))
-    for number, level in enumerate(levels, 1):
-        source = level.read_text()
+    world_source = (root / f'Game/Levels/{world}.lean').read_text()
+    parts = re.split(r'^Level (\d+)\s*$', world_source, flags=re.M)
+    levels = parts[2::2]
+    for number, source in enumerate(levels, 1):
+        if int(parts[2 * number - 1]) != number:
+            raise ValueError(f'Unexpected level order in {world}: {parts[2 * number - 1]}')
         text += f'## {number}. {strings(source, "Title")[0]}\n\n'
         text += strings(source, 'Introduction')[0].replace('](images/', '](../images/') + '\n\n'
         statement = re.search(r'^Statement\b.*?(?= := by\n)', source, re.M | re.S)[0]

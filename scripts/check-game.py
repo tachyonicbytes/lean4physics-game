@@ -9,32 +9,33 @@ game = json.loads((data / 'game.json').read_text())
 expected = {'UniformMotion': 9, 'Acceleration': 8, 'Thermodynamics': 8, 'MomentumEnergy': 8}
 assert game['worldSize'] == expected, game['worldSize']
 assert sorted(game['worlds']['edges']) == sorted([['UniformMotion', 'Acceleration'], ['UniformMotion', 'Thermodynamics'], ['Acceleration', 'MomentumEnergy']]), game['worlds']['edges']
-imports = []
+sources = []
 names = set()
 for world, count in expected.items():
-    aggregator = (root / f'Game/Levels/{world}.lean').read_text()
-    modules = re.findall(rf'^import (Game\.Levels\.{world}\.\w+)$', aggregator, re.M)
-    assert len(modules) == len(set(modules)) == count, modules
-    imports.extend(modules)
-    boss_source = (root / (modules[-1].replace('.', '/') + '.lean')).read_text()
-    assert 'Title "Boss:' in boss_source, world
-    assert not re.search(r'^New(?:Tactic|Theorem|Definition) ', boss_source, re.M), world
-    for number, module in enumerate(modules, 1):
-        source = (root / (module.replace('.', '/') + '.lean')).read_text()
-        assert re.search(rf'^Level {number}$', source, re.M), module
-        name = re.search(r'^Statement (\w+)', source, re.M).group(1)
+    path = root / f'Game/Levels/{world}.lean'
+    source = path.read_text()
+    sources.append(source)
+    levels = re.split(r'^Level (\d+)\s*$', source, flags=re.M)
+    assert len(levels) == 1 + 2 * count, world
+    for number in range(1, count + 1):
+        assert int(levels[2 * number - 1]) == number, (world, number)
+        level_source = levels[2 * number]
+        if number == count:
+            assert 'Title "Boss:' in level_source, world
+            assert not re.search(r'^New(?:Tactic|Theorem|Definition) ', level_source, re.M), world
+        match = re.search(r'^Statement (\w+)', level_source, re.M)
+        assert match, (world, number)
+        name = match.group(1)
         assert name not in names, name
         names.add(name)
-        assert f'TheoremDoc PhysicsGame.{name} ' in source, module
+        assert f'TheoremDoc PhysicsGame.{name} ' in level_source, (world, number)
         level = json.loads((data / f'level__{world}__{number}.json').read_text())
         assert level['statementName'] == f'PhysicsGame.{name}', level['statementName']
-        assert not re.search(r'\b(sorry|admit)\b', source), module
-        for earlier in re.findall(rf'^import (Game\.Levels\.{world}\.\w+)$', source, re.M):
-            assert earlier in modules[:number - 1], (module, earlier)
+        assert level['module'] == f'Game.Levels.{world}', level['module']
+        assert not re.search(r'\b(sorry|admit)\b', level_source), (world, number)
 
 docs = '\n'.join(p.read_text() for p in (root / 'Game/Doc').glob('*.lean'))
-for module in imports:
-    source = (root / (module.replace('.', '/') + '.lean')).read_text()
+for source in sources:
     for kind in ('Tactic', 'Theorem', 'Definition'):
         for line in re.findall(rf'^New{kind} (.+)$', source, re.M):
             for item in line.split():
